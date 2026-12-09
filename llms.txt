@@ -2,7 +2,7 @@
 
 > AtomUI 生态各产品面向 LLM 的文档索引。
 
-生成产物：由源文档生成，不要手工编辑。修改内容请回到控件文档、源码 public surface、Token 类型或生成数据、Gallery ShowCase 或源码结构。
+由 atomui-agent-docs 自动生成。更新项目源码或根目录的 agent-docs.json 后重新生成。
 
 ## Products
 
