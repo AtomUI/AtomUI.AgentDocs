@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "product": "AtomUI",
+  "latest": "6.3.3",
+  "versions": [
+    {
+      "version": "6.3.3",
+      "prerelease": false,
+      "manifest": "6.3.3/manifest.json"
+    }
+  ]
+}

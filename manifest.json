@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "id": "AtomUI",
+      "displayName": "AtomUI",
+      "description": {
+        "en": "An Avalonia UI framework with reusable controls, design tokens, and multiple design languages."
+      },
+      "defaultLanguage": "en",
+      "packages": [
+        "AtomUI.Controls",
+        "AtomUI.Controls.Shared",
+        "AtomUI.Core",
+        "AtomUI.Desktop.Controls",
+        "AtomUI.Desktop.Controls.ColorPicker",
+        "AtomUI.Desktop.Controls.DataGrid",
+        "AtomUI.Desktop.Controls.Extras"
+      ],
+      "latest": "6.3.3",
+      "manifest": "AtomUI/manifest.json"
+    }
+  ]
+}

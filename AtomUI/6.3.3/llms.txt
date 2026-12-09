@@ -1,0 +1,479 @@
+# AtomUI 6.3.3
+
+> An Avalonia UI framework with reusable controls, design tokens, and multiple design languages.
+
+Generated file: produced from source documents, do not edit by hand. Change the control docs, public source surface, token types or generated data, Gallery ShowCase, or source structure instead.
+
+## Docs
+
+- [Full docs](./llms-full-en.txt): Complete documentation
+- [Small docs](./llms-small-en.txt): Overview, imports and API
+
+## Other
+
+- [Alert](./controls/alert/index-en.md): A feedback banner that shows a status message of one of four severities, with an optional status icon, description, action content and close button. The control never hides itself: the close button only raises CloseRequest.
+- [ArrowDecoratedBox](./controls/arrow-decorated-box/index-en.md): Concrete arrow-decorated box with its default theme: a content box with a triangular arrow. Tooltips, tours and flyout presenters host it as their arrow decorator part; the contract is the one of AbstractArrowDecoratedBox.
+- [ArrowIndicator](./controls/arrow-indicator/index-en.md): The arrow of an arrow decorated box: a right-angled isosceles triangle ArrowSize wide and half as high, pointing up in its own coordinates (the box rotates it). The tip is rounded with a true arc of TipRadius and the base corners flare into the box edge with arcs of BaseRadius, the construction of the antd rounded arrow; both radii 0 give the plain border triangle of CSS frameworks.
+- [AsyncImage](./controls/async-image/index-en.md): An image that is loaded and decoded asynchronously and can show a loading placeholder, an error placeholder and a fallback image.
+- [AutoComplete](./controls/auto-complete/index-en.md): The single-line AbstractAutoComplete: an input whose text box is a line edit and that lists matching suggestions in a popup while the user types.
+- [AutoCompleteSearchEdit](./controls/auto-complete-search-edit/index-en.md): The AbstractAutoComplete whose text box is a SearchEdit with a search button. The user can pick a suggestion or ask for a search with the entered text.
+- [AutoCompleteTextArea](./controls/auto-complete-text-area/index-en.md): The AbstractAutoComplete whose text box is a multi-line TextArea. The suggestion popup opens next to the line that holds the caret.
+- [Avatar](./controls/avatar/index-en.md): The avatar that the default theme is written for and that AvatarGroup arranges among its children. The behavior is defined by AbstractAvatar.
+- [AvatarGroup](./controls/avatar-group/index-en.md): Lays out the avatars in Children in one row, each one overlapping the previous one. When MaxDisplayCount hides avatars, a "+N" avatar at the end opens them in a flyout. The size, shape and motion settings of the group are passed down to every avatar in it.
+- [BackTopFloatButton](./controls/back-top-float-button/index-en.md): A back-to-top button for desktop applications: a float button that appears when Target is scrolled down by VisibilityHeight and scrolls it back to the top when clicked. BackTopFloatButtonHost creates its own button and floats it in the scoped overlay layer; an embedded button is laid out by its parent. The description, set through ContentControl, is shown only in the Square shape.
+- [BackTopFloatButtonHost](./controls/back-top-float-button-host/index-en.md): The desktop host that shows a BackTopFloatButton in the scoped overlay layer of the nearest layer host. The button is created when the host is attached to a visual tree, and the properties set on the host are forwarded to it.
+- [BaseNavMenuItemHeader](./controls/base-nav-menu-item-header/index-en.md): Base class of the header of a NavMenuItem, which shows the icon, the text and the sub-menu indicator of the item and carries the state values that the header themes select on.
+- [BaseTabControl](./controls/base-tab-control/index-en.md): Base class of the desktop tab controls TabControl and CardTabControl. It presents the items as tabs in a tab strip above, below or beside the content of the selected tab, draws the separator line along the tab strip, and provides tab closing, drag reordering and the overflow list of the tabs that do not fit in the tab strip.
+- [BorderBeam](./controls/border-beam/index-en.md): Draws a light beam that travels along a ring around its content, on top of it and without taking pointer input. The ring comes from a content that implements IBorderBeamAwareControl; for any other content it is given by the BorderThickness and CornerRadius of this control.
+- [Breadcrumb](./controls/breadcrumb/index-en.md): Displays a location path as a row of BreadcrumbItem containers, with a separator between each adjacent pair; the last item has no separator. An item that is not a BreadcrumbItem gets one generated. An item that implements IBreadcrumbItemData can supply its own content, icon, separator and navigation data.
+- [BreadcrumbItem](./controls/breadcrumb-item/index-en.md): One item of a Breadcrumb, with an optional icon before its content and an optional separator after it.
+- [Button](./controls/button/index-en.md): The button of the desktop library. On top of AbstractButton it adds the visual kind (ButtonType), the shape of the frame (Shape), the ghost, danger and loading looks, a size step (SizeType) and the placement, size and padding of the icon and of the content. An explicit Color and Variant replace what the kind resolves to. The button plays a wave animation when it is released while IsWaveSpiritEnabled allows it, and it takes part in a compact Space, which adjusts its corner radius to its place in the group.
+- [ButtonSpinner](./controls/button-spinner/index-en.md): An input frame with a handle of increase and decrease buttons at its left or right edge. The control holds no value itself: it only raises SpinEvent, and a handler of that event changes the value.
+- [Calendar](./controls/calendar/index-en.md): A desktop calendar, and the single owner of its business state: Value, Mode and the three public events are managed here. The date panel and the headers only submit changes.
+- [Card](./controls/card/index-en.md): Desktop card with a header area, an optional cover, a body and an actions row, styled after Ant Design. The body shows plain content or one of the dedicated content kinds (CardMetaContent, CardTabsContent, CardGridContent). The card tells them apart by the type of the value assigned to Content; grid content makes the frame keep square bottom corners.
+- [CardActionButton](./controls/card-action-button/index-en.md): Icon button for one entry of the actions row of a Card: it stretches to fill its column and its icon follows the action icon size of the card.
+- [CardGridContent](./controls/card-grid-content/index-en.md): Grid content of a Card: every item is shown in a CardGridItem on the grid defined by ColumnDefinitions and RowDefinitions, with separator lines between the cells. Set it as the Content of a card to use the grid layout.
+- [CardGridItem](./controls/card-grid-item/index-en.md): One cell of the grid content of a Card, used directly as an item of CardGridContent or created by it as the container of an item. The cell shows its content and takes its place in the grid from Row, Column, RowSpan and ColumnSpan.
+- [CardMetaContent](./controls/card-meta-content/index-en.md): Card content that shows an optional avatar to the left of a title and a description. Use it as the content of a Card: Header becomes the title and Content the description.
+- [CardTabControl](./controls/card-tab-control/index-en.md): A tab control with card tabs. The tabs have rounded corners on the edge away from the content, an add-tab button can be shown next to them, and each item is hosted in a card-shaped TabItem.
+- [CardTabStrip](./controls/card-tab-strip/index-en.md): A tab strip whose tabs are rendered as cards. Every tab takes its corner radius and border thickness from the strip, and only the corners on the TabStripPlacement side of a tab are rounded. An optional add button raises AddTabRequest.
+- [CardTabsContent](./controls/card-tabs-content/index-en.md): Tabs body for the content of a Card: a tab bar with the tabs declared in Items or supplied by TabItemsSource, and below it the content of the selected tab. The tabs are shown by a TabControl inside the template.
+- [Carousel](./controls/carousel/index-en.md): A desktop carousel that shows one item per page and changes the page through autoplay, the previous/next buttons, the pagination indicator or a pointer swipe. AbstractCarousel owns the paging and autoplay rules. This class decides which of these input methods are available and where the buttons and the indicator are placed.
+- [CarouselNavButton](./controls/carousel-nav-button/index-en.md): The previous and next buttons of a Carousel. The type declares no member of its own; it exists so that the carousel theme can style the arrows apart from other IconButton instances.
+- [CarouselPage](./controls/carousel-page/index-en.md): The container of one page of a Carousel.
+- [Cascader](./controls/cascader/index-en.md): Cascade selection control: a drop-down select that presents a tree of ICascaderOption level by level and selects one option or, with IsMultiple, a set of options.
+- [CascaderView](./controls/cascader-view/index-en.md): Lists options level by level: opening an option with children adds its children as a further list beside the earlier levels. One option is selected through SelectedOption, or several are checked through SelectedOptions while IsCheckable is set. While a filter is active, the lists are replaced by the matching option paths.
+- [CascaderViewItem](./controls/cascader-view-item/index-en.md): The container of one option in a level of a CascaderView. It shows the icon and the header of the option, preceded by a check box when ToggleType is CheckBox.
+- [CheckBox](./controls/check-box/index-en.md): Desktop check box. It adds nothing to AbstractCheckBox and is the type that the desktop theme and the semantic parts target.
+- [CheckBoxGroup](./controls/check-box-group/index-en.md): Desktop check box group. It adds nothing to AbstractCheckBoxGroup and is the type that the desktop theme targets.
+- [CheckableTag](./controls/checkable-tag/index-en.md): The checkable tag of the desktop control set. It adds no behavior to AbstractCheckableTag; it is the type the tag theme targets and the container that the items part of a CheckableTagGroup creates for each entry of its options.
+- [CheckableTagGroup](./controls/checkable-tag-group/index-en.md): The checkable tag group of the desktop control set. It adds no behavior to AbstractCheckableTagGroup; its theme provides the items part that generates one CheckableTag for each entry of its options.
+- [CircleProgress](./controls/circle-progress/index-en.md): A progress ring that starts at the top and runs clockwise, with the progress info in its center. Unlike the base class, it supplies the Token resource keys of the minimum sizes of the centered text and icon, which the theme enables with UseExtraInfoSizeTokenResources.
+- [Col](./controls/col/index-en.md): A column of a Row. Its properties decide how much of the 24 columns of the row the content of the column occupies at each breakpoint.
+- [Collapse](./controls/collapse/index-en.md): A list of collapsible panels in the Ant Design style. Each item is shown by a CollapseItem that has a header, an expand icon and a content area, and is expanded while it is selected.
+- [CollapseItem](./controls/collapse-item/index-en.md): The panel of a Collapse: a header with an expand icon, the header content and an optional add-on, above the content that is shown while the panel is expanded. A collapse uses an item of this type as the panel of its data entry and creates one for every other entry.
+- [ColorPicker](./controls/color-picker/index-en.md): Color picker that edits a single color. The popup hosts a ColorPickerView, and the picker itself shows the color in its color indicator and, when IsTextVisible is true, as formatted text. While IsNeedConfirm is true (confirm mode below), the popup edits a draft, and only CommitConfirmationDraft writes that draft to Value.
+- [ColorPickerView](./controls/color-picker-view/index-en.md): Editor surface of a single color, exposed through Value. ColorPicker creates it as its presenter, and it can also be placed directly, without that control.
+- [ComboBox](./controls/combo-box/index-en.md): An Ant Design style combo box: a drop-down list of options with an optional editable text box that filters the options, add-ons outside and inside the input frame, and a clear button. It reports its selected item to a form and shows the feedback of that form.
+- [ComboBoxItem](./controls/combo-box-item/index-en.md): An option of the ComboBox drop-down. Selecting it on a pointer press or tap goes through the owner, which commits the selection and closes the drop-down. The owner sets IsCandidateSelected on the item highlighted as the pending selection; Enter commits it.
+- [CompactSpace](./controls/compact-space/index-en.md): Lays its Children out as one joined row or column without gaps between the items. Each item is told whether it is the first, a middle or the last item and what the orientation is, so that it can drop the corners that touch a neighbour. The length an item takes comes from the CompactSpace.ItemSize attached property.
+- [CompactSpaceAddOn](./controls/compact-space-add-on/index-en.md): A text or content piece attached to the start or end of a CompactSpace group and drawn as one of its joined segments; its index in Children decides the side. Match its StyleVariant and Status with those of the joined input controls.
+- [CompactSpaceAwareAutoComplete](./controls/compact-space-aware-auto-complete/index-en.md): Base class of AutoComplete and AutoCompleteSearchEdit that lets the control take part in a compact space. The space reports where the control lies among its siblings and in which direction they are arranged. The control stores this in CompactSpaceItemPosition, CompactSpaceOrientation and IsUsedInCompactSpace, which its ControlTheme binds into the template.
+- [CompactSpaceFiller](./controls/compact-space-filler/index-en.md): An invisible item for a CompactSpace that fills the length the other items leave over. Set a star size on it, such as 5* through CompactSpace.ItemSize, to push the other items to one side. Use at most one filler and put it last; it is left out when the items are told their position.
+- [ContextMenu](./controls/context-menu/index-en.md): A context menu: the menu that a control attaches through its ContextMenu property. An item that is a MenuSeparatorData is shown as a MenuSeparator; every other item becomes a MenuItem. The items are shown in a Popup owned by the menu, to which the shadow and motion settings of the menu are handed.
+- [CountBadge](./controls/count-badge/index-en.md): The desktop count badge. It adds to AbstractCountBadge the adorner that paints the count indicator.
+- [DashboardProgress](./controls/dashboard-progress/index-en.md): A dashboard progress indicator: an arc that leaves out a gap of GapDegree degrees on the side selected by DashboardGapPosition, with the progress info in its center. Unlike the base class, it supplies the Token resource keys of the minimum sizes of the centered text and icon, which the theme enables with UseExtraInfoSizeTokenResources.
+- [DataGrid](./controls/data-grid/index-en.md): A data table with editable, sortable, filterable and groupable columns, row details, selection and paging. A row source that supports range loading is read by range instead of as a whole.
+- [DataGridCell](./controls/data-grid-cell/index-en.md): A cell of a DataGrid body row. The owning DataGridColumn generates the content and supplies the theme and the style classes. The cell mirrors the selection, current, editing, validity and focus state in its :selected, :current, :edited, :invalid and :focus pseudo-classes, and forwards pointer presses to the grid, which handles focus, selection and editing. Cells that have no owning column, row or grid, such as the corner header cells, are skipped by that logic.
+- [DataGridCellsPresenter](./controls/data-grid-cells-presenter/index-en.md): Panel in the template of a DataGridRow that measures and arranges the cells of the row, including its filler cell, with column virtualization, clipping against frozen columns and support for auto-sized columns. It implements IChildIndexProvider with the display index of the cell's column as child index; the filler cell is not counted as a child.
+- [DataGridColumnHeadersPresenter](./controls/data-grid-column-headers-presenter/index-en.md): The panel that lays out the header cells of the columns in the header row of a DataGrid, left-frozen, scrolling and right-frozen headers in separate ranges, together with the drag indicator.
+- [DataGridDetailsPresenter](./controls/data-grid-details-presenter/index-en.md): Presents the details section inside a row template. The owning row sets ContentHeight; the section is laid out next to the row group indentation and, unless the grid freezes row details, it is clipped where it would cover the elements to its left while the grid scrolls horizontally.
+- [DataGridFrozenGrid](./controls/data-grid-frozen-grid/index-en.md): A grid used as the root layout of the row and row group header templates. It provides the IsFrozen attached property, which marks the direct children that the row group header keeps in place while the grid scrolls horizontally.
+- [DataGridGroupColumnHeadersPresenter](./controls/data-grid-group-column-headers-presenter/index-en.md): The panel that lays out the header row of a DataGrid with grouped columns: the header of each group above the header cells of the columns and groups it contains.
+- [DataGridRow](./controls/data-grid-row/index-en.md): One row of a DataGrid: it holds the cells, the row header and the details section of one data item. The grid creates, fills and recycles its rows itself.
+- [DataGridRowGroupHeader](./controls/data-grid-row-group-header/index-en.md): The header row that a data grid shows for a group of rows. It shows the name of the grouped property and the number of items in the group, and its expander button collapses or expands the group.
+- [DataGridRowHeader](./controls/data-grid-row-header/index-en.md): The row indicator cell at the start of a DataGridRow or of a group header row. It mirrors the invalid, selected, editing and current state of the owning row, or the current state of the owning group header, as pseudo-classes.
+- [DataGridRowsPresenter](./controls/data-grid-rows-presenter/index-en.md): Used within the template of a DataGrid to specify the location in the control's visual tree where the rows are to be added.
+- [DatePicker](./controls/date-picker/index-en.md): An input that lets the user pick a single date, optionally with a time, in a calendar popup or by typing text in the format given by Format.
+- [DateViewer](./controls/date-viewer/index-en.md): A single calendar panel that shows a grid of days, months, quarters or years and stores the pick in Value: a date, a week, a month, a quarter or a year, as SelectionUnit selects. When Calendar embeds the panel, navigation and picks are forwarded to it and the footer with the Today button is hidden.
+- [DefaultTourIndicator](./controls/default-tour-indicator/index-en.md): Step indicator that renders one dot per step and fills the dot of the active step with IndicatorActiveColor. The dots are created in code as Ellipse elements that carry only the marker class of the popup.indicator part and, when active, the active class; their size, color and spacing come from the theme selectors and bindings, so TourPopupIndicatorStyle can restyle every dot across visual roots.
+- [Descriptions](./controls/descriptions/index-en.md): Displays label and content pairs in a grid whose column count follows the media breakpoint, below an optional bar with a title and an extra area. The entries are DescriptionItem objects in Items or imported from ItemsSource; this control creates the visual of each entry.
+- [Dialog](./controls/dialog/index-en.md): A dialog with a header, a body and a footer that holds buttons, shown in the overlay layer of a window or in a window of its own, as DialogHostType selects. The control holds the state of the open dialog; its host creates the visible surface and lays it out.
+- [DialogButton](./controls/dialog-button/index-en.md): A button that carries the information a dialog needs to act on its click: its Role and the standard button it stands for. It is styled by the theme of the regular Button.
+- [DialogButtonBox](./controls/dialog-button-box/index-en.md): Lays out the action buttons of a dialog: the standard buttons selected by StandardButtons and the buttons of CustomButtons.
+- [DotBadge](./controls/dot-badge/index-en.md): The desktop dot badge. It adds to AbstractDotBadge the adorner that paints the status dot.
+- [Drawer](./controls/drawer/index-en.md): A panel that opens at an edge of the area given by OpenOn and shows a title, extra content, body content and an optional footer. Set IsOpen to show or hide it. The mask and the panel are drawn by a container that is created when the drawer opens and is hosted in a presentation layer outside the visual tree of this control. The container takes its state from the properties of this control.
+- [DropdownButton](./controls/dropdown-button/index-en.md): A button that opens the MenuFlyout set as DropdownFlyout when the user hovers over it, clicks it or focuses it, as selected by TriggerType. Its placement, arrow, motion and popup settings are forwarded to that flyout, and a click on one of its items raises MenuItemClicked.
+- [Empty](./controls/empty/index-en.md): The empty-state placeholder: a built-in or custom illustration, a description and an optional footer. With the palette tokens enabled, the built-in illustration takes its colors from the shared palette tokens and follows their changes; an explicitly set color property still wins.
+- [Expander](./controls/expander/index-en.md): A panel with a header that shows or hides the content in the direction of ExpandDirection. The element that toggles the expander is selected with TriggerType.
+- [FlexPanel](./controls/flex-panel/index-en.md): A panel that arranges child controls using CSS FlexBox principles. It organizes child items in one or more lines along a main-axis (either row or column) and provides advanced control over their sizing and layout.
+- [FloatButton](./controls/float-button/index-en.md): A float button for desktop applications: an icon button that can carry a description, a badge and a tooltip. An embedded button is laid out by its parent. FloatButtonHost creates its own button and floats it in the scoped overlay layer. The description, set through ContentControl, is shown only in the Square shape.
+- [FloatButtonGroup](./controls/float-button-group/index-en.md): A group of float buttons. With Trigger set to Default, the group is a plain list of the buttons in Children; otherwise a trigger button opens and closes them as a menu. When its parent resolves to a scoped overlay layer, the group positions itself in that layer from Placement and the float offsets.
+- [FloatButtonGroupHost](./controls/float-button-group-host/index-en.md): Host that creates one floating button group at run time and shows it in the scoped overlay layer of the nearest layer host, instead of in its own visual tree. The content of the host becomes the items of the group, and the properties set on the host are forwarded to the group, which exists only while the host is attached to a visual tree.
+- [FloatButtonHost](./controls/float-button-host/index-en.md): Host that shows a single FloatButton in the scoped overlay layer of the nearest layer host. The button is created at run time and follows the properties set on the host.
+- [FloatableTreeView](./controls/floatable-tree-view/index-en.md): A TreeView that keeps track of the flyout assigned to its TreeViewFlyout property: IsOpen mirrors the open state of the flyout, Opened and Closed are raised when the flyout opens and closes, Close hides the flyout, and the flyout is shown at the tree while IsPopupPinnedOpen is true.
+- [FlyoutHost](./controls/flyout-host/index-en.md): Hosts the anchor of its Flyout and opens the flyout at it in response to Trigger. The anchor is the Content of this control. While attached to the visual tree, this host forwards its placement, motion and shadow properties to the flyout.
+- [FlyoutPresenter](./controls/flyout-presenter/index-en.md): The box that presents the content of a Flyout inside the popup, styled by the shared ArrowDecoratedBox theme.
+- [Form](./controls/form/index-en.md): A form that stacks its items in one column, or in one row while FormLayout is Inline, and wraps every item that is not a FormItem in one. Only form items take part in the values, validation and submit of the form. The layout and style settings of the form are bound to each item. A SubmitButton or ResetButton inside the form submits or resets it, and the delete button of an item removes the item from the form.
+- [FormActionsItem](./controls/form-actions-item/index-en.md): A FormItem that holds the action buttons of a form, such as submit and reset. It accepts any content without an IFormItemAware implementation, and it is no value item by default, so the owner form does not judge its validity.
+- [FormItem](./controls/form-item/index-en.md): A row of a Form. It shows a label, the value control given as Content, an optional tooltip icon, extra content, and the help text and validation messages of the item, and it runs the validators of the item for the form.
+- [FormItemDecorator](./controls/form-item-decorator/index-en.md): Wraps the single input control given as Child, so that a form item can use it as its value control, and shows optional Extra content next to it. Form value and validation calls are forwarded to the child, and the value changes of the child are reported to the form item. SizeType, IsMotionEnabled and StyleVariant are relayed to the child.
+- [FormValidateFeedback](./controls/form-validate-feedback/index-en.md): Shows the validation feedback of a form item. ValidateStatus selects what is shown: the control is hidden while the status is Default, and otherwise presents the content and template pair of that status. The theme of this control defines no default content or template. The default Form theme provides a template that creates the control bound to the form's properties of the same names, and sets an icon template for each of the four statuses.
+- [GradientColorPicker](./controls/gradient-color-picker/index-en.md): Color picker that edits a linear gradient. The popup hosts a GradientColorPickerView, and the picker itself shows the gradient in its color indicator and, when IsTextVisible is true, as one text run per stop. While IsNeedConfirm is true (confirm mode below), the popup edits a draft, and only CommitConfirmationDraft writes that draft to Value.
+- [GradientColorPickerView](./controls/gradient-color-picker-view/index-en.md): Editor surface of a linear gradient, exposed through Value. GradientColorPicker creates it as its presenter.
+- [GroupBox](./controls/group-box/index-en.md): A frame with a header that interrupts the top border, for grouping related content. The control paints the frame itself in Render: the background and the border start at the vertical middle of the header, and the border is left out behind it. A replacement template must keep the PART_HeaderContent and PART_Frame parts; without PART_HeaderContent the control paints neither background nor border.
+- [HighlightableTextBlock](./controls/highlightable-text-block/index-en.md): A TextBlock that highlights the occurrences of HighlightWords in its text, for example to show why an item matched a filter. The highlighting works by replacing the inherited Inlines, so Inlines set directly are lost whenever the highlighting is rebuilt.
+- [HorizontalNavMenuItemHeader](./controls/horizontal-nav-menu-item-header/index-en.md): Header of a NavMenuItem in horizontal mode, showing the icon and the text of the entry. A top-level entry draws the active bar along its bottom edge, in the light style only; an entry of a drop-down shows a sub-menu arrow instead, see IsTopLevel. The item template hosts the header as PART_Header.
+- [HyperLinkButton](./controls/hyper-link-button/index-en.md): A hyperlink rendered as a text button. The states and the navigation are defined by AbstractHyperLinkButton; this class only adds the binding that keeps the loading icon aligned with the button icon.
+- [HyperLinkTextBlock](./controls/hyper-link-text-block/index-en.md): A control that shows Text as a hyperlink and raises Click when the link is activated with the left mouse button or with the Enter or Space key.
+- [IconButton](./controls/icon-button/index-en.md): A button that shows a single icon and no text. It has the contract of AbstractIconButton and adds no members; it only supplies the type that IconButtonTheme targets.
+- [IconPresenter](./controls/icon-presenter/index-en.md): Hosts one PathIcon as its only child and gives it the presenter's size and brush.
+- [IconTemplatePresenter](./controls/icon-template-presenter/index-en.md): Hosts the icon built from IconTemplate as its only child and gives it the presenter's size and brush. Each presenter builds its own icon, so one template can serve many presenters.
+- [ImageGroupPreviewer](./controls/image-group-previewer/index-en.md): Shows a group of images as covers laid out by ItemsPanel and opens the preview on the cover that was clicked.
+- [ImagePreviewer](./controls/image-previewer/index-en.md): Image previewer that shows a single cover while closed and opens the full preview of ItemsSource. The cover is the item at CoverIndex, clamped into the range of the items. The theme sizes the cover with CoverWidth and CoverHeight.
+- [InlineNavMenuItemHeader](./controls/inline-nav-menu-item-header/index-en.md): The header of a menu item in Inline mode: the icon, the title content and the arrow that marks an item that has a submenu, indented by the nesting depth of the item.
+- [LineEdit](./controls/line-edit/index-en.md): A text input with an add-on on each side of its text area. LeftAddOn and RightAddOn sit outside the border of the text area, while the add-ons built from InnerLeftContentTemplate and InnerRightContentTemplate sit inside it.
+- [ListBox](./controls/list-box/index-en.md): A list that presents its items as ListBoxItem rows with AtomUI sizing, split lines, an empty indicator and text filtering. The row settings of the list are forwarded to every row container.
+- [ListBoxItem](./controls/list-box-item/index-en.md): Container of one entry row in a ListBox, generated from the item source or supplied by the application.
+- [ListTransfer](./controls/list-transfer/index-en.md): A transfer whose two panels show flat lists. Each panel presents the list view held by SourceView or TargetView, a TransferListView by default. A PageSize greater than 0 pages both lists.
+- [ListView](./controls/list-view/index-en.md): Displays a scrollable list of data items in ListViewItem containers, with selection, grouping, filtering, sorting and paging.
+- [ListViewItem](./controls/list-view-item/index-en.md): Container for one item of a ListView; also the base class of the group header of a grouped list.
+- [LunarCalendar](./controls/lunar-calendar/index-en.md): A Calendar whose cells also show lunar information: the lunar day, solar terms, traditional festivals and, through a HolidayProvider, holidays and adjusted workdays.
+- [MarqueeLabel](./controls/marquee-label/index-en.md): A AbstractMarqueeLabel that binds its text gap and scrolling speed to the design tokens of MarqueeLabelToken when it is attached, because it has no control theme that supplies them.
+- [Masonry](./controls/masonry/index-en.md): A masonry (waterfall) layout control that organizes children of uneven heights into columns using stable-column assignments by default, with classic shortest-column reflow available through LayoutStrategy.
+- [MediaBreakPointIndicator](./controls/media-break-point-indicator/index-en.md): Template part without visuals that reports the breakpoint of its host's width. Breakpoint styles select it by MediaQueryIndicatorName and set MediaBreakPoint through container queries on the enclosing query container, and the host follows the changes through MediaBreakPointChanged.
+- [Mentions](./controls/mentions/index-en.md): Multi-line text input that opens a list of candidates when one of the TriggerPrefix characters is typed. Picking a candidate inserts its text into the input. The candidates come from OptionsSource, filtered by the text typed after the trigger, or from OptionsAsyncLoader. Value holds the resulting plain text.
+- [Menu](./controls/menu/index-en.md): A horizontal menu bar whose entries open their submenu in a dropdown. Each item is shown by a first-level MenuItem container; a MenuItemGroupData item becomes a titled MenuItemGroup and a MenuSeparatorData item a vertical separator. A menu hosted in a detached title-bar popup lies outside the visual tree of its host window, so it relays item clicks to that window itself.
+- [MenuFlyoutPresenter](./controls/menu-flyout-presenter/index-en.md): Presents the items of a MenuFlyout as the menu of its popup. The theme wraps the items in an arrow decorated box and a scroll host, and limits the height of the popup to DisplayPageSize item rows while IsScrollEnabled is true. The flyout that creates the presenter relays its arrow, motion and scrolling settings to it; the presenter relays motion, size type, page size and the overlay popup switch to its menu items.
+- [MenuItem](./controls/menu-item/index-en.md): An entry of a Menu, a ContextMenu or a menu flyout. An entry that has items is a submenu entry: the child entries are shown in the popup that the template provides as PART_Popup, which opens and closes with IsSubMenuOpen. A child that is a MenuSeparatorData is shown as a MenuSeparator, a child that is a MenuItemGroupData as a MenuItemGroup, and every other child as a MenuItem.
+- [MenuItemGroup](./controls/menu-item-group/index-en.md): A titled list of entries inside a menu, matching the item group of Ant Design (ant-menu-item-group). The header is drawn as a title row that does not react to input, and the items are menu items or separators.
+- [MenuSeparator](./controls/menu-separator/index-en.md): A separator line inside a menu. The host menu creates one for each MenuSeparatorData entry. The control has no template: Render paints the line itself.
+- [MessageBox](./controls/message-box/index-en.md): A Dialog that shows a status icon beside the message in Content, an OK button and, for Confirm, a Cancel button. Dragging is disabled by default; set IsDragMovable to allow it. The static ShowMessageBoxAsync and ShowMessageBoxModalAsync methods create a message box, show it and return the result of its close.
+- [MessageCard](./controls/message-card/index-en.md): One message of a WindowMessageManager: a status icon and a text that enter, stack and close with a motion.
+- [NavMenu](./controls/nav-menu/index-en.md): A navigation menu that shows a tree of INavMenuNode entries, with optional groups and dividers. Mode selects the layout and how submenus open: in place below the parent in the inline layout, as popups in the horizontal and vertical layouts. The menu is a single keyboard stop and draws its own keyboard focus outline.
+- [NotificationCard](./controls/notification-card/index-en.md): The card that WindowNotificationManager shows for one notification: a status icon, a title, the description and an optional actions area, with a close button at the top right corner and an optional progress bar at the bottom. A card created without a manager is standalone and gets no hover pause.
+- [NumericUpDown](./controls/numeric-up-down/index-en.md): The numeric up-down control: a text box in a frame with an optional clear button, add-on segments outside the frame and content slots inside it, with - and + handles while ShowButtonSpinner is true. Parsing, range checks and validation come from AbstractNumericUpDown.
+- [OptionButton](./controls/option-button/index-en.md): Desktop option button: one option of an OptionButtonGroup. It adds nothing to AbstractOptionButton and is the type that the desktop theme targets.
+- [OptionButtonGroup](./controls/option-button-group/index-en.md): Desktop option button group. It adds nothing to AbstractOptionButtonGroup beyond creating OptionButton containers, and is the type that the desktop theme targets.
+- [OptionButtonGroupChrome](./controls/option-button-group-chrome/index-en.md): Template part that paints the outer frame, option separators and selected-option outline for an AbstractOptionButtonGroup. Omitting this part from a custom template lets a theme render its own group chrome purely in XAML.
+- [OtpLineEdit](./controls/otp-line-edit/index-en.md): One-time password input for the desktop. It presents the code one character per cell, with an optional separator between the cells and an optional clear button beside them; AbstractOtpInput owns the text and the editing.
+- [Pagination](./controls/pagination/index-en.md): A pager that lists the pages as numbered items between a previous and a next item. IsShowTotalInfo, IsShowSizeChanger and IsShowQuickJumper add a total text before the list, a page-size changer and a quick jumper after it.
+- [Popup](./controls/popup/index-en.md): A popup with open and close motions, a shadow that follows its host kind, and anchor placement that reports when it flips. The content is shown in its own window or in the overlay layer of the parent window, and inherits the Token owner of the control that hosts it.
+- [PopupConfirm](./controls/popup-confirm/index-en.md): A flyout host whose popup asks the user to confirm or cancel with an icon, a title, a description, an OK button and a Cancel button. The popup opens at the content of this control; the properties of this control provide what it shows. Clicking a button raises Confirmed or Cancelled on this control and then starts closing the popup.
+- [ProgressBar](./controls/progress-bar/index-en.md): A line progress bar. In the FontAndStrokePresets mode, which its theme sets, it reads the stroke thickness of the three size presets, the inner padding, the info margin and the candidates of the inner label color from Tokens; without that mode the stroke thickness falls back to the built-in defaults and no Token spacing or label color is applied.
+- [QRCode](./controls/qr-code/index-en.md): A QR code image. The class adds nothing to its base class; it exists so that the desktop library can attach its own theme, whose template draws the image, the center icon and the status cover.
+- [RadioButton](./controls/radio-button/index-en.md): Desktop radio button. It adds nothing to AbstractRadioButton and is the type that the desktop theme and the semantic parts target.
+- [RadioButtonGroup](./controls/radio-button-group/index-en.md): Desktop radio button group. It adds nothing to AbstractRadioButtonGroup beyond creating RadioButton containers, and is the type that the desktop theme targets.
+- [RangeDatePicker](./controls/range-date-picker/index-en.md): Two-part input for choosing a range of dates, or of dates with a time, in a calendar popup. Each endpoint is shown in its own input box and can also be typed. The endpoints of a range committed from the popup are ordered by date before they are written to RangeStartSelectedDate and RangeEndSelectedDate.
+- [RangeDateViewer](./controls/range-date-viewer/index-en.md): Two side-by-side calendar panels for picking a date range: the first pick sets the start of Value, the second sets its end, and the second panel shows the period after the first one.
+- [RangeTimePicker](./controls/range-time-picker/index-en.md): An input field for a range of times of day. Each of its two text boxes, the start and the end, takes a typed time or picks it in a popup with hour, minute, second and AM/PM columns; the results are RangeStartSelectedTime and RangeEndSelectedTime.
+- [Rate](./controls/rate/index-en.md): Desktop rate control. It adds the per-star tooltips of ToolTips to AbstractRate.
+- [ReactiveWindow](./controls/reactive-window/index-en.md): A ReactiveUI Window that implements the IViewFor interface and will activate your ViewModel automatically if the view model implements IActivatableViewModel. When the DataContext property changes, this class will update the ViewModel property with the new DataContext value, and vice versa.
+- [ResetButton](./controls/reset-button/index-en.md): A form button that raises a bubbling Reset event when it is clicked. The Form that contains the button handles the event with Reset.
+- [Result](./controls/result/index-en.md): Result control for desktop layouts. While it is attached and UseResultPresentationTokenResources is true, which the desktop theme sets, it takes the line height ratios of the header and the sub-header and the size and color of the status icon from the theme tokens. A line height ratio set explicitly through RelativeHeaderLineHeight or RelativeSubHeaderLineHeight is kept instead of the token value.
+- [RibbonBadge](./controls/ribbon-badge/index-en.md): The desktop ribbon badge. It adds to AbstractRibbonBadge the adorner that paints the ribbon.
+- [Row](./controls/row/index-en.md): A panel that lays its children out as columns on a 24-column grid, from left to right and, by default, wrapped onto further lines when they do not fit in the width of the row.
+- [ScrollBar](./controls/scroll-bar/index-en.md): A scroll bar of the desktop ScrollViewer. It carries the lite mode of that scroll viewer and forwards it to its ScrollBarThumb, which draws a thinner thumb in lite mode.
+- [ScrollBarThumb](./controls/scroll-bar-thumb/index-en.md): The draggable thumb of a ScrollBar. Its theme draws it as a rounded border whose thickness and colors come from the tokens of the scroll viewer.
+- [ScrollViewer](./controls/scroll-viewer/index-en.md): Scroll viewer for desktop layouts; the templates of controls that scroll their content host it as well. Its own template arranges the content, a horizontal and a vertical ScrollBar and the separator in the corner between the two scroll bars, and the scroll bars take their settings from this control.
+- [SearchEdit](./controls/search-edit/index-en.md): A LineEdit with a search button attached to the end of the input. Clicking the button raises SearchRequested; pressing Enter raises it as well while IsSearchOnEnterEnabled is true.
+- [Segmented](./controls/segmented/index-en.md): Desktop segmented control. It creates SegmentedItem containers for its items and supplies the paint of the selection thumb: under the desktop theme, a thumb brush or shadow that is not set comes from the SegmentedToken.ItemSelectedBg and the tertiary box shadow token resources.
+- [SegmentedItem](./controls/segmented-item/index-en.md): Item of a Segmented. It adds nothing to AbstractSegmentedItem and is the type that the desktop item theme targets.
+- [SegmentedThumb](./controls/segmented-thumb/index-en.md): Renders the sliding selection indicator inside a segmented control template.
+- [Select](./controls/select/index-en.md): A drop-down list that selects one option, several options or tags from a set of ISelectOption items, as chosen by Mode. The options are declared in Options or supplied by OptionsSource, and can be loaded asynchronously through OptionsLoader.
+- [SelectableTextBlock](./controls/selectable-text-block/index-en.md): A text block whose text the user can select with the pointer or with the select-all shortcut, and copy with the platform's copy shortcut. The selection is painted with SelectionBrush.
+- [Separator](./controls/separator/index-en.md): A separator that supplies the layout with four separator design tokens when the theme asks for them: the padding around the title, the default position of the title, the horizontal margin of a vertical line and the vertical block inset of a vertical line. Values set on the control itself take precedence over the tokens.
+- [SeparatorRail](./controls/separator-rail/index-en.md): Draws a single Separator rail line segment. Two instances (start and end) are arranged around the title by AbstractSeparator; each instance renders one horizontal or vertical line across its own bounds, honoring the separator variant (solid, dotted, dashed) and render scale.
+- [SimpleButton](./controls/simple-button/index-en.md): A button that consists of the Avalonia Button alone and declares no member of its own. None of the members of the button in the AtomUI.Desktop.Controls library exist on this type.
+- [SimplePagination](./controls/simple-pagination/index-en.md): A pager made of a previous button, an input for the page number, the page count text and a next button.
+- [Skeleton](./controls/skeleton/index-en.md): The composite skeleton: an optional avatar, a title and a paragraph of placeholder blocks that stand in for Content while IsLoading is true.
+- [SkeletonAvatar](./controls/skeleton-avatar/index-en.md): A round or square block that stands in for an avatar. It is also the avatar block of a Skeleton.
+- [SkeletonButton](./controls/skeleton-button/index-en.md): Block placeholder that stands in for a button, with the outline and the width chosen by Shape.
+- [SkeletonImage](./controls/skeleton-image/index-en.md): A placeholder that stands in for an image: a square block with an image icon in its center.
+- [SkeletonInput](./controls/skeleton-input/index-en.md): A placeholder that stands in for an input: a single block five times as wide as its height, stretched to the width of its parent while IsBlock is true.
+- [SkeletonLine](./controls/skeleton-line/index-en.md): A single placeholder bar of a skeleton, for example one row of a SkeletonParagraph.
+- [SkeletonNode](./controls/skeleton-node/index-en.md): An image placeholder that shows its Content in the center of the block instead of the image icon.
+- [SkeletonParagraph](./controls/skeleton-paragraph/index-en.md): The paragraph placeholder of a skeleton: a vertical stack of SkeletonLine rows that all take the background of the paragraph.
+- [SkeletonTitle](./controls/skeleton-title/index-en.md): The title placeholder of a composite skeleton: a single line that is 50% wide by default and is styled as a SkeletonLine.
+- [Slider](./controls/slider/index-en.md): A slider that lets the user pick one value, or one value per handle while IsRangeMode is set, by moving a thumb along a track. Each thumb shows a tooltip with its value, and the rail can carry marks.
+- [SliderThumb](./controls/slider-thumb/index-en.md): The draggable handle of a Slider, created by the slider track. Render paints the handle as a circle by default or as a rounded rectangle when ThumbCornerRadius is set, with its border and outline ring. A pointer drag on the thumb is reported through the DragStarted, DragDelta and DragCompleted events, which bubble up to the slider.
+- [SliderTrack](./controls/slider-track/index-en.md): The track of a Slider, created by the template of the slider as PART_Track. It owns the groove, the filled segments, the marks and one thumb per handle, lays them out along the rail, and maps positions and drag distances on the rail to values.
+- [Space](./controls/space/index-en.md): Arranges its children with the layout of AbstractSpace, takes the gaps between items and lines from the size preset, optionally places a separator between adjacent items and paints a background and border behind them. It has no template: Render paints the background and border.
+- [Spin](./controls/spin/index-en.md): Shows a loading state over its content. While IsSpinning is true the content is dimmed or blurred behind a mask and a loading indicator with an optional tip is centered over it; otherwise the content is shown as is.
+- [SpinIndicator](./controls/spin-indicator/index-en.md): The loading indicator of the Spin control: four dots that fade in one after another, or the custom indicator set with CustomIndicator, which replaces the dots. It has no tokens of its own; its theme reads the tokens of the owner.
+- [Splash](./controls/splash/index-en.md): Content of the startup splash, shown by SplashWindow before the kernel is committed. It relies only on global Tokens and system fonts, and its layout is defined entirely by its ControlTheme. The template part PART_CloseButton is optional: in the error state, a click on it raises CloseRequested.
+- [SplashProgressBar](./controls/splash-progress-bar/index-en.md): Progress bar of the splash. It has no template: Render paints the track and the determinate progress, while the indeterminate progress is advanced frame by frame on the render thread by a custom composition visual attached to this control, so it keeps moving while the UI thread is blocked by the commit. The Offset of a layout child cannot be animated instead: Visual.SynchronizeCompositionProperties rewrites properties such as the Offset of the composition visual of a layout element on every synchronization and removes the animations on it, so the indicator would stop at the layout origin. The composition visual can only be created and sized in code: it depends on the compositor and on the layout result that are available after attachment, which a ControlTheme cannot express.
+- [SplashWindow](./controls/splash-window/index-en.md): Host window of the splash. It derives from the Avalonia Window and does not depend on an AtomUI theme; it carries all of its resources itself: the global Tokens, the default theme and an optional custom theme.
+- [SplitButton](./controls/split-button/index-en.md): A button whose primary part acts as a regular button and whose secondary part opens a Flyout anchored at it. The primary part shows Content and Icon, the secondary part shows OpenIndicator.
+- [SplitView](./controls/split-view/index-en.md): A split view that animates the pane between its open and closed position, with a separate duration for opening and for closing.
+- [Splitter](./controls/splitter/index-en.md): Lays its children out as resizable panels separated by draggable split bars, along the axis chosen by Orientation. The size, the size limits, the collapse settings and the collapse state of a panel are attached properties that are set on the panel itself, for example SizeProperty and CollapsibleProperty.
+- [Statistic](./controls/statistic/index-en.md): Displays a number with an optional title, prefix and suffix, formatted as a number with a fixed number of decimal digits or by a formatter of your own.
+- [StatisticCountUp](./controls/statistic-count-up/index-en.md): A number that counts up to EndValue: when the control is loaded it animates from the current AnimatingValue, which starts at 0, and it animates again whenever EndValue changes while the control is attached to a visual tree.
+- [Steps](./controls/steps/index-en.md): Desktop steps control: shows its items as a sequence of steps and marks the progress through them with Current. The form of the steps is chosen with Type and their direction with Orientation. Each item is presented by a StepsItem container, and the appearance values set on the control are forwarded to every step. Activating a step does not change Current: while IsItemClickable is true, the control raises CurrentChangeRequested and the application decides whether to move Current.
+- [StepsItem](./controls/steps-item/index-en.md): One step of a Steps control: the container that the control creates for each of its items. It adds the layout state that the owner assigns to the header, sub-header, icon and status of AbstractStepsItem, and forwards a click or an Enter or Space key press on an invocable step to the owner as a request to make the step current.
+- [StepsProgressBar](./controls/steps-progress-bar/index-en.md): A line progress bar divided into equal steps. In the FontAndStepPresets mode, which its theme sets, it reads the info margin, the gap between steps and the minimum width of a step from the StepsProgressBarToken; without that mode the built-in defaults are used.
+- [SubmitButton](./controls/submit-button/index-en.md): A form button that raises a bubbling Submit event when it is clicked. The Form that contains the button handles the event with Submit. Set IsWatchValidateResult to disable the button while the form is invalid.
+- [SwitchKnob](./controls/switch-knob/index-en.md): Renders the sliding knob and optional loading indicator inside a toggle switch template.
+- [SwitchTrack](./controls/switch-track/index-en.md): Draws the default switch track without owning any toggle state or layout.
+- [TabControl](./controls/tab-control/index-en.md): A tab control with line tabs. The selected tab is marked by an ink bar, each item is hosted in a line-shaped TabItem, and the content area shows the content of the selected tab.
+- [TabItem](./controls/tab-item/index-en.md): One tab of a TabControl or a CardTabControl. It shows the header, an optional leading icon and an optional close button, and it reports focus and pointer input to the owning tab control, which updates the selection and drives tab activation and drag reordering.
+- [TabStrip](./controls/tab-strip/index-en.md): A tab strip whose tabs are line items, with an indicator bar that marks the selected tab. The bar is positioned in code from the bounds of the selected tab's container, so it follows arrangement, scrolling and the offset of a tab reorder preview.
+- [TabStripItem](./controls/tab-strip-item/index-en.md): One tab of a tab strip or tab control. The strip creates an instance for each item of its items source, or accepts a TabStripItem that is used directly as an item as its own container. For an item that implements ITabItemData, the strip copies the values of the item onto the tab. The tab is not a token owner: the content it hosts keeps the token owner inherited from its host.
+- [Tag](./controls/tag/index-en.md): The tag of the desktop control set: text with an optional icon and an optional close button. It maps each TagStatus to the matching status color of TagToken, which lets a design language give the tag its own status colors. All other behavior comes from AbstractTag.
+- [TextArea](./controls/text-area/index-en.md): Multi-line text input. Its height follows Lines, or the content while IsAutoSize is set, and IsResizable adds a grip for dragging the height.
+- [TextBlock](./controls/text-block/index-en.md): A text block that can be the value control of a form item: it reports Text as its form value through IFormItemAware. Its default font style is Normal, and its text is not clipped to the bounds of the control.
+- [TextBox](./controls/text-box/index-en.md): Text box for plain input; NumericUpDown, pickers and select filters embed a derived text box. Its effective corner radius follows CornerRadius, adjusted to its position among adjacent items when the box is used in a compact space.
+- [TextMorph](./controls/text-morph/index-en.md): Transitions between successive single-line labels.
+- [TextReveal](./controls/text-reveal/index-en.md): Reveals display text without changing its layout or accessibility semantics.
+- [TextShimmer](./controls/text-shimmer/index-en.md): Adds a traveling highlight to text that describes ongoing work.
+- [TextTourIndicator](./controls/text-tour-indicator/index-en.md): Step indicator that shows the position in the tour as text such as 2 / 5: the one-based number of the active step, a slash, and the number of steps. The text follows ActiveIndex and StepCount. Assign it to Indicator of the tour.
+- [ThemeConfigProvider](./controls/theme-config-provider/index-en.md): A scope of the theme scope graph that gives its content a theme configuration of its own. Once it is attached to the logical tree it is registered with the theme manager under the theme context inherited from an ancestor, and the content reads the theme of this scope: the theme variant, the theme resources and the Token values that Config sets.
+- [TimePicker](./controls/time-picker/index-en.md): An input field for a single time of day. The user types the time or picks it in a popup with hour, minute, second and AM/PM columns; the result is SelectedTime.
+- [TimeViewCell](./controls/time-view-cell/index-en.md): One selectable option in a column of the time view shown in a picker popup.
+- [Timeline](./controls/timeline/index-en.md): Displays a sequence of items along a vertical or horizontal line, each item in a TimelineItem marked by an indicator node.
+- [TimelineItem](./controls/timeline-item/index-en.md): One node of a Timeline, showing an indicator on the line with an optional label and a content body.
+- [TimerStatistic](./controls/timer-statistic/index-en.md): Displays the time left until Value or the time passed since it, refreshing itself on a timer while the control is attached to a visual tree and effectively visible.
+- [ToggleIconButton](./controls/toggle-icon-button/index-en.md): A toggle button that shows one icon while unchecked and another while checked, with no text. It has the contract of AbstractToggleIconButton and adds no members; it only supplies the type that ToggleIconButtonTheme targets.
+- [ToggleSwitch](./controls/toggle-switch/index-en.md): The toggle switch for desktop apps: a track that holds the on and the off content and a handle that slides to the other end when the switch is checked. It derives from AbstractToggleSwitch and reads its sizes and colors from ToggleSwitchToken through its theme.
+- [ToggleSwitchContentPanel](./controls/toggle-switch-content-panel/index-en.md): Content canvas used inside a toggle switch template to measure on/off content presenters and position them via render transforms driven by OnContentOffset and OffContentOffset.
+- [ToolTip](./controls/tool-tip/index-en.md): A tool tip: a content control with an arrow, shown by a popup next to its host. A host sets its tooltip through the attached properties of this class, and the tooltip service or the app opens it through IsOpenProperty. Plain tip content gets a tooltip created for it; a ToolTip instance set as the tip is used as it is and also supplies the popup with the mask and arrow geometry that the shadow follows.
+- [Tour](./controls/tour/index-en.md): A guided tour that leads through a list of steps. Each step points at a target control: a mask dims the surrounding area, leaves the target uncovered and shows a card next to it. The steps are the content of the control or come from StepsSource, and IsOpen controls whether the tour is shown.
+- [TourStep](./controls/tour-step/index-en.md): One step of a Tour: a popup card with a title, a cover, a description and a close button, plus the options that tell the Tour which control to point at and how to show this step. Put instances into Tour.Steps, or give the Tour other ITourStepOption items and it creates a step for each of them. A step is visible only while it is the current step. A null option makes the step use the value of the Tour. The Tour copies its value into every step option that is still null when the Tour is initialized and whenever its steps change, so the step then holds that copy instead of null.
+- [TransferListItem](./controls/transfer-list-item/index-en.md): The container of one row in a TransferListView. The theme shows the checkbox of a checkable row and the remove button of a row that is not checkable.
+- [TransferListView](./controls/transfer-list-view/index-en.md): The list view of one panel of a transfer. It shows the items of the panel as TransferListItem rows, keeps SelectedKeys in step with the checked rows, and reports rows to remove through ItemsRemoved without removing anything itself. The item decorator of the panel drives the view through ITransferView.
+- [TransferRemoveItemButton](./controls/transfer-remove-item-button/index-en.md): The button of a transfer list row that requests the removal of the item of the row. It is visible when the row is not checkable. Its click makes TransferListView raise ItemsRemoved with the item of the row.
+- [TransferTreeView](./controls/transfer-tree-view/index-en.md): The tree view of one panel of a tree transfer. It shows the nodes of the panel as TransferTreeViewItem containers, keeps SelectedKeys in step with the checked nodes, and leaves the nodes masked by MaskKeys out of checking. The item decorator of the panel drives the view through ITransferView. The view has neither pagination nor node removal, and the decorator shows no select menu.
+- [TransferTreeViewItem](./controls/transfer-tree-view-item/index-en.md): The container of one node in a TransferTreeView, also for the child nodes of that node.
+- [TreeSelect](./controls/tree-select/index-en.md): A select control whose drop-down shows a tree. In single selection the selection box shows the header of SelectedItem as text; with IsMultiple it shows the nodes of SelectedItems as tags.
+- [TreeTransfer](./controls/tree-transfer/index-en.md): A transfer whose items are tree nodes. The source panel is the SourceView tree view; the target panel lists the nodes whose keys are in TargetKeys and pass the target filter.
+- [TreeView](./controls/tree-view/index-en.md): A tree of hierarchical nodes, each shown by a TreeViewItem container. It supports selecting several nodes, check boxes, child nodes loaded on demand, filtering and dragging nodes. As a form item its value is the selection.
+- [TreeViewFlyoutPresenter](./controls/tree-view-flyout-presenter/index-en.md): Shows the items of a TreeViewFlyout in its popup: a FloatableTreeView that renders its items inside the ArrowDecoratedBox of its template and answers the shadow mask queries GetMaskCornerRadius, GetMaskBounds and GetMaskBackground from that box.
+- [TreeViewItem](./controls/tree-view-item/index-en.md): The container of one node in a TreeView: it hosts the node header and the children viewport, mirrors the state of the item data it was prepared from, and routes checking, selection and expansion through the interaction handler of the owning tree.
+- [TreeViewItemDecoration](./controls/tree-view-item-decoration/index-en.md): Renders the stock tree header background and connection lines inside its template.
+- [Upload](./controls/upload/index-en.md): A file upload control. It collects files through a trigger, for example a picker or a drop area, shows them in a list with their upload progress and uploads them through the UploadTransport. Every step is reported by an event, and the control provides its files as the value of a form item.
+- [UploadDefaultDropArea](./controls/upload-default-drop-area/index-en.md): The default drop area shown inside an upload trigger: a dashed frame with an icon, a heading and a sub-heading, which tells the user to click or drag files into the area.
+- [UploadDropZone](./controls/upload-drop-zone/index-en.md): A drag-and-drop target for the Upload above it in the visual tree: dropped files and folders are handed to that Upload for processing, and a click opens its picker unless IsOpenFileDialogOnClick is false. Its constructor makes the zone a drop target, and it reports a drag through DragState and the UploadDropZonePseudoClass pseudo-classes.
+- [UploadTrigger](./controls/upload-trigger/index-en.md): The click area of an Upload: a pointer release over it, even one a child has handled, makes the Upload above it in the visual tree open its picker for files or folders, as SourceKind selects. While attached, ListType and IsMotionEnabled follow that Upload.
+- [VerticalSeparator](./controls/vertical-separator/index-en.md): A Separator whose line is vertical by default.
+- [Watermark](./controls/watermark/index-en.md): Adorner that repeats a WatermarkGlyph over the bounds of an element. It is created and installed by SetGlyph, repaints whenever a property of the glyph changes, and lets pointer input pass through to the element.
+- [Window](./controls/window/index-en.md): Desktop window whose template draws an AtomUI frame: a default WindowTitleBar with caption buttons, logo and add-on areas, the content area, and optional decorative layers behind the window, the title bar and the content. Client-side decorations are always enabled on Windows, enabled on Linux only when the windowing platform needs managed decorations, and disabled on macOS.
+- [WindowMessageManager](./controls/window-message-manager/index-en.md): Shows transient messages at an edge of a window. Each message becomes a MessageCard that is listed or folded into a stack with the other cards, and that closes by itself after its expiration. A manager created with a TopLevel installs itself into the feedback layer of that window.
+- [WindowNotificationManager](./controls/window-notification-manager/index-en.md): Shows notifications as cards at one edge of a window and closes each of them after its expiration. A manager created with a TopLevel installs itself into the feedback layer of that window; one created without a host renders inline wherever the caller places it.
+- [WindowTitleBar](./controls/window-title-bar/index-en.md): Title bar for a desktop window: the logo, the title, optional add-on content on both sides of the title and the caption buttons, laid out for the host operating system.
+- [WindowTitleBarButton](./controls/window-title-bar-button/index-en.md): An icon button intended for application-owned actions in a window title bar add-on.
+- [WindowTitleBarToggleButton](./controls/window-title-bar-toggle-button/index-en.md): A checked/unchecked icon button intended for application-owned actions in a window title bar add-on.
+
+## Optional
+
+- [Alert Semantic Structure](./controls/alert/semantic-en.md)
+- [ArrowDecoratedBox Semantic Structure](./controls/arrow-decorated-box/semantic-en.md)
+- [ArrowIndicator Semantic Structure](./controls/arrow-indicator/semantic-en.md)
+- [AsyncImage Semantic Structure](./controls/async-image/semantic-en.md)
+- [AutoComplete Semantic Structure](./controls/auto-complete/semantic-en.md)
+- [AutoCompleteSearchEdit Semantic Structure](./controls/auto-complete-search-edit/semantic-en.md)
+- [AutoCompleteTextArea Semantic Structure](./controls/auto-complete-text-area/semantic-en.md)
+- [Avatar Semantic Structure](./controls/avatar/semantic-en.md)
+- [AvatarGroup Semantic Structure](./controls/avatar-group/semantic-en.md)
+- [BackTopFloatButton Semantic Structure](./controls/back-top-float-button/semantic-en.md)
+- [BackTopFloatButtonHost Semantic Structure](./controls/back-top-float-button-host/semantic-en.md)
+- [BaseNavMenuItemHeader Semantic Structure](./controls/base-nav-menu-item-header/semantic-en.md)
+- [BaseTabControl Semantic Structure](./controls/base-tab-control/semantic-en.md)
+- [BorderBeam Semantic Structure](./controls/border-beam/semantic-en.md)
+- [Breadcrumb Semantic Structure](./controls/breadcrumb/semantic-en.md)
+- [BreadcrumbItem Semantic Structure](./controls/breadcrumb-item/semantic-en.md)
+- [Button Semantic Structure](./controls/button/semantic-en.md)
+- [ButtonSpinner Semantic Structure](./controls/button-spinner/semantic-en.md)
+- [Calendar Semantic Structure](./controls/calendar/semantic-en.md)
+- [Card Semantic Structure](./controls/card/semantic-en.md)
+- [CardActionButton Semantic Structure](./controls/card-action-button/semantic-en.md)
+- [CardGridContent Semantic Structure](./controls/card-grid-content/semantic-en.md)
+- [CardGridItem Semantic Structure](./controls/card-grid-item/semantic-en.md)
+- [CardMetaContent Semantic Structure](./controls/card-meta-content/semantic-en.md)
+- [CardTabControl Semantic Structure](./controls/card-tab-control/semantic-en.md)
+- [CardTabStrip Semantic Structure](./controls/card-tab-strip/semantic-en.md)
+- [CardTabsContent Semantic Structure](./controls/card-tabs-content/semantic-en.md)
+- [Carousel Semantic Structure](./controls/carousel/semantic-en.md)
+- [CarouselNavButton Semantic Structure](./controls/carousel-nav-button/semantic-en.md)
+- [CarouselPage Semantic Structure](./controls/carousel-page/semantic-en.md)
+- [Cascader Semantic Structure](./controls/cascader/semantic-en.md)
+- [CascaderView Semantic Structure](./controls/cascader-view/semantic-en.md)
+- [CascaderViewItem Semantic Structure](./controls/cascader-view-item/semantic-en.md)
+- [CheckBox Semantic Structure](./controls/check-box/semantic-en.md)
+- [CheckBoxGroup Semantic Structure](./controls/check-box-group/semantic-en.md)
+- [CheckableTag Semantic Structure](./controls/checkable-tag/semantic-en.md)
+- [CheckableTagGroup Semantic Structure](./controls/checkable-tag-group/semantic-en.md)
+- [CircleProgress Semantic Structure](./controls/circle-progress/semantic-en.md)
+- [Col Semantic Structure](./controls/col/semantic-en.md)
+- [Collapse Semantic Structure](./controls/collapse/semantic-en.md)
+- [CollapseItem Semantic Structure](./controls/collapse-item/semantic-en.md)
+- [ColorPicker Semantic Structure](./controls/color-picker/semantic-en.md)
+- [ColorPickerView Semantic Structure](./controls/color-picker-view/semantic-en.md)
+- [ComboBox Semantic Structure](./controls/combo-box/semantic-en.md)
+- [ComboBoxItem Semantic Structure](./controls/combo-box-item/semantic-en.md)
+- [CompactSpace Semantic Structure](./controls/compact-space/semantic-en.md)
+- [CompactSpaceAddOn Semantic Structure](./controls/compact-space-add-on/semantic-en.md)
+- [CompactSpaceAwareAutoComplete Semantic Structure](./controls/compact-space-aware-auto-complete/semantic-en.md)
+- [CompactSpaceFiller Semantic Structure](./controls/compact-space-filler/semantic-en.md)
+- [ContextMenu Semantic Structure](./controls/context-menu/semantic-en.md)
+- [CountBadge Semantic Structure](./controls/count-badge/semantic-en.md)
+- [DashboardProgress Semantic Structure](./controls/dashboard-progress/semantic-en.md)
+- [DataGrid Semantic Structure](./controls/data-grid/semantic-en.md)
+- [DataGridCell Semantic Structure](./controls/data-grid-cell/semantic-en.md)
+- [DataGridCellsPresenter Semantic Structure](./controls/data-grid-cells-presenter/semantic-en.md)
+- [DataGridColumnHeadersPresenter Semantic Structure](./controls/data-grid-column-headers-presenter/semantic-en.md)
+- [DataGridDetailsPresenter Semantic Structure](./controls/data-grid-details-presenter/semantic-en.md)
+- [DataGridFrozenGrid Semantic Structure](./controls/data-grid-frozen-grid/semantic-en.md)
+- [DataGridGroupColumnHeadersPresenter Semantic Structure](./controls/data-grid-group-column-headers-presenter/semantic-en.md)
+- [DataGridRow Semantic Structure](./controls/data-grid-row/semantic-en.md)
+- [DataGridRowGroupHeader Semantic Structure](./controls/data-grid-row-group-header/semantic-en.md)
+- [DataGridRowHeader Semantic Structure](./controls/data-grid-row-header/semantic-en.md)
+- [DataGridRowsPresenter Semantic Structure](./controls/data-grid-rows-presenter/semantic-en.md)
+- [DatePicker Semantic Structure](./controls/date-picker/semantic-en.md)
+- [DateViewer Semantic Structure](./controls/date-viewer/semantic-en.md)
+- [DefaultTourIndicator Semantic Structure](./controls/default-tour-indicator/semantic-en.md)
+- [Descriptions Semantic Structure](./controls/descriptions/semantic-en.md)
+- [Dialog Semantic Structure](./controls/dialog/semantic-en.md)
+- [DialogButton Semantic Structure](./controls/dialog-button/semantic-en.md)
+- [DialogButtonBox Semantic Structure](./controls/dialog-button-box/semantic-en.md)
+- [DotBadge Semantic Structure](./controls/dot-badge/semantic-en.md)
+- [Drawer Semantic Structure](./controls/drawer/semantic-en.md)
+- [DropdownButton Semantic Structure](./controls/dropdown-button/semantic-en.md)
+- [Empty Semantic Structure](./controls/empty/semantic-en.md)
+- [Expander Semantic Structure](./controls/expander/semantic-en.md)
+- [FlexPanel Semantic Structure](./controls/flex-panel/semantic-en.md)
+- [FloatButton Semantic Structure](./controls/float-button/semantic-en.md)
+- [FloatButtonGroup Semantic Structure](./controls/float-button-group/semantic-en.md)
+- [FloatButtonGroupHost Semantic Structure](./controls/float-button-group-host/semantic-en.md)
+- [FloatButtonHost Semantic Structure](./controls/float-button-host/semantic-en.md)
+- [FloatableTreeView Semantic Structure](./controls/floatable-tree-view/semantic-en.md)
+- [FlyoutHost Semantic Structure](./controls/flyout-host/semantic-en.md)
+- [FlyoutPresenter Semantic Structure](./controls/flyout-presenter/semantic-en.md)
+- [Form Semantic Structure](./controls/form/semantic-en.md)
+- [FormActionsItem Semantic Structure](./controls/form-actions-item/semantic-en.md)
+- [FormItem Semantic Structure](./controls/form-item/semantic-en.md)
+- [FormItemDecorator Semantic Structure](./controls/form-item-decorator/semantic-en.md)
+- [FormValidateFeedback Semantic Structure](./controls/form-validate-feedback/semantic-en.md)
+- [GradientColorPicker Semantic Structure](./controls/gradient-color-picker/semantic-en.md)
+- [GradientColorPickerView Semantic Structure](./controls/gradient-color-picker-view/semantic-en.md)
+- [GroupBox Semantic Structure](./controls/group-box/semantic-en.md)
+- [HighlightableTextBlock Semantic Structure](./controls/highlightable-text-block/semantic-en.md)
+- [HorizontalNavMenuItemHeader Semantic Structure](./controls/horizontal-nav-menu-item-header/semantic-en.md)
+- [HyperLinkButton Semantic Structure](./controls/hyper-link-button/semantic-en.md)
+- [HyperLinkTextBlock Semantic Structure](./controls/hyper-link-text-block/semantic-en.md)
+- [IconButton Semantic Structure](./controls/icon-button/semantic-en.md)
+- [IconPresenter Semantic Structure](./controls/icon-presenter/semantic-en.md)
+- [IconTemplatePresenter Semantic Structure](./controls/icon-template-presenter/semantic-en.md)
+- [ImageGroupPreviewer Semantic Structure](./controls/image-group-previewer/semantic-en.md)
+- [ImagePreviewer Semantic Structure](./controls/image-previewer/semantic-en.md)
+- [InlineNavMenuItemHeader Semantic Structure](./controls/inline-nav-menu-item-header/semantic-en.md)
+- [LineEdit Semantic Structure](./controls/line-edit/semantic-en.md)
+- [ListBox Semantic Structure](./controls/list-box/semantic-en.md)
+- [ListBoxItem Semantic Structure](./controls/list-box-item/semantic-en.md)
+- [ListTransfer Semantic Structure](./controls/list-transfer/semantic-en.md)
+- [ListView Semantic Structure](./controls/list-view/semantic-en.md)
+- [ListViewItem Semantic Structure](./controls/list-view-item/semantic-en.md)
+- [LunarCalendar Semantic Structure](./controls/lunar-calendar/semantic-en.md)
+- [MarqueeLabel Semantic Structure](./controls/marquee-label/semantic-en.md)
+- [Masonry Semantic Structure](./controls/masonry/semantic-en.md)
+- [MediaBreakPointIndicator Semantic Structure](./controls/media-break-point-indicator/semantic-en.md)
+- [Mentions Semantic Structure](./controls/mentions/semantic-en.md)
+- [Menu Semantic Structure](./controls/menu/semantic-en.md)
+- [MenuFlyoutPresenter Semantic Structure](./controls/menu-flyout-presenter/semantic-en.md)
+- [MenuItem Semantic Structure](./controls/menu-item/semantic-en.md)
+- [MenuItemGroup Semantic Structure](./controls/menu-item-group/semantic-en.md)
+- [MenuSeparator Semantic Structure](./controls/menu-separator/semantic-en.md)
+- [MessageBox Semantic Structure](./controls/message-box/semantic-en.md)
+- [MessageCard Semantic Structure](./controls/message-card/semantic-en.md)
+- [NavMenu Semantic Structure](./controls/nav-menu/semantic-en.md)
+- [NotificationCard Semantic Structure](./controls/notification-card/semantic-en.md)
+- [NumericUpDown Semantic Structure](./controls/numeric-up-down/semantic-en.md)
+- [OptionButton Semantic Structure](./controls/option-button/semantic-en.md)
+- [OptionButtonGroup Semantic Structure](./controls/option-button-group/semantic-en.md)
+- [OptionButtonGroupChrome Semantic Structure](./controls/option-button-group-chrome/semantic-en.md)
+- [OtpLineEdit Semantic Structure](./controls/otp-line-edit/semantic-en.md)
+- [Pagination Semantic Structure](./controls/pagination/semantic-en.md)
+- [Popup Semantic Structure](./controls/popup/semantic-en.md)
+- [PopupConfirm Semantic Structure](./controls/popup-confirm/semantic-en.md)
+- [ProgressBar Semantic Structure](./controls/progress-bar/semantic-en.md)
+- [QRCode Semantic Structure](./controls/qr-code/semantic-en.md)
+- [RadioButton Semantic Structure](./controls/radio-button/semantic-en.md)
+- [RadioButtonGroup Semantic Structure](./controls/radio-button-group/semantic-en.md)
+- [RangeDatePicker Semantic Structure](./controls/range-date-picker/semantic-en.md)
+- [RangeDateViewer Semantic Structure](./controls/range-date-viewer/semantic-en.md)
+- [RangeTimePicker Semantic Structure](./controls/range-time-picker/semantic-en.md)
+- [Rate Semantic Structure](./controls/rate/semantic-en.md)
+- [ReactiveWindow Semantic Structure](./controls/reactive-window/semantic-en.md)
+- [ResetButton Semantic Structure](./controls/reset-button/semantic-en.md)
+- [Result Semantic Structure](./controls/result/semantic-en.md)
+- [RibbonBadge Semantic Structure](./controls/ribbon-badge/semantic-en.md)
+- [Row Semantic Structure](./controls/row/semantic-en.md)
+- [ScrollBar Semantic Structure](./controls/scroll-bar/semantic-en.md)
+- [ScrollBarThumb Semantic Structure](./controls/scroll-bar-thumb/semantic-en.md)
+- [ScrollViewer Semantic Structure](./controls/scroll-viewer/semantic-en.md)
+- [SearchEdit Semantic Structure](./controls/search-edit/semantic-en.md)
+- [Segmented Semantic Structure](./controls/segmented/semantic-en.md)
+- [SegmentedItem Semantic Structure](./controls/segmented-item/semantic-en.md)
+- [SegmentedThumb Semantic Structure](./controls/segmented-thumb/semantic-en.md)
+- [Select Semantic Structure](./controls/select/semantic-en.md)
+- [SelectableTextBlock Semantic Structure](./controls/selectable-text-block/semantic-en.md)
+- [Separator Semantic Structure](./controls/separator/semantic-en.md)
+- [SeparatorRail Semantic Structure](./controls/separator-rail/semantic-en.md)
+- [SimpleButton Semantic Structure](./controls/simple-button/semantic-en.md)
+- [SimplePagination Semantic Structure](./controls/simple-pagination/semantic-en.md)
+- [Skeleton Semantic Structure](./controls/skeleton/semantic-en.md)
+- [SkeletonAvatar Semantic Structure](./controls/skeleton-avatar/semantic-en.md)
+- [SkeletonButton Semantic Structure](./controls/skeleton-button/semantic-en.md)
+- [SkeletonImage Semantic Structure](./controls/skeleton-image/semantic-en.md)
+- [SkeletonInput Semantic Structure](./controls/skeleton-input/semantic-en.md)
+- [SkeletonLine Semantic Structure](./controls/skeleton-line/semantic-en.md)
+- [SkeletonNode Semantic Structure](./controls/skeleton-node/semantic-en.md)
+- [SkeletonParagraph Semantic Structure](./controls/skeleton-paragraph/semantic-en.md)
+- [SkeletonTitle Semantic Structure](./controls/skeleton-title/semantic-en.md)
+- [Slider Semantic Structure](./controls/slider/semantic-en.md)
+- [SliderThumb Semantic Structure](./controls/slider-thumb/semantic-en.md)
+- [SliderTrack Semantic Structure](./controls/slider-track/semantic-en.md)
+- [Space Semantic Structure](./controls/space/semantic-en.md)
+- [Spin Semantic Structure](./controls/spin/semantic-en.md)
+- [SpinIndicator Semantic Structure](./controls/spin-indicator/semantic-en.md)
+- [Splash Semantic Structure](./controls/splash/semantic-en.md)
+- [SplashProgressBar Semantic Structure](./controls/splash-progress-bar/semantic-en.md)
+- [SplashWindow Semantic Structure](./controls/splash-window/semantic-en.md)
+- [SplitButton Semantic Structure](./controls/split-button/semantic-en.md)
+- [SplitView Semantic Structure](./controls/split-view/semantic-en.md)
+- [Splitter Semantic Structure](./controls/splitter/semantic-en.md)
+- [Statistic Semantic Structure](./controls/statistic/semantic-en.md)
+- [StatisticCountUp Semantic Structure](./controls/statistic-count-up/semantic-en.md)
+- [Steps Semantic Structure](./controls/steps/semantic-en.md)
+- [StepsItem Semantic Structure](./controls/steps-item/semantic-en.md)
+- [StepsProgressBar Semantic Structure](./controls/steps-progress-bar/semantic-en.md)
+- [SubmitButton Semantic Structure](./controls/submit-button/semantic-en.md)
+- [SwitchKnob Semantic Structure](./controls/switch-knob/semantic-en.md)
+- [SwitchTrack Semantic Structure](./controls/switch-track/semantic-en.md)
+- [TabControl Semantic Structure](./controls/tab-control/semantic-en.md)
+- [TabItem Semantic Structure](./controls/tab-item/semantic-en.md)
+- [TabStrip Semantic Structure](./controls/tab-strip/semantic-en.md)
+- [TabStripItem Semantic Structure](./controls/tab-strip-item/semantic-en.md)
+- [Tag Semantic Structure](./controls/tag/semantic-en.md)
+- [TextArea Semantic Structure](./controls/text-area/semantic-en.md)
+- [TextBlock Semantic Structure](./controls/text-block/semantic-en.md)
+- [TextBox Semantic Structure](./controls/text-box/semantic-en.md)
+- [TextMorph Semantic Structure](./controls/text-morph/semantic-en.md)
+- [TextReveal Semantic Structure](./controls/text-reveal/semantic-en.md)
+- [TextShimmer Semantic Structure](./controls/text-shimmer/semantic-en.md)
+- [TextTourIndicator Semantic Structure](./controls/text-tour-indicator/semantic-en.md)
+- [ThemeConfigProvider Semantic Structure](./controls/theme-config-provider/semantic-en.md)
+- [TimePicker Semantic Structure](./controls/time-picker/semantic-en.md)
+- [TimeViewCell Semantic Structure](./controls/time-view-cell/semantic-en.md)
+- [Timeline Semantic Structure](./controls/timeline/semantic-en.md)
+- [TimelineItem Semantic Structure](./controls/timeline-item/semantic-en.md)
+- [TimerStatistic Semantic Structure](./controls/timer-statistic/semantic-en.md)
+- [ToggleIconButton Semantic Structure](./controls/toggle-icon-button/semantic-en.md)
+- [ToggleSwitch Semantic Structure](./controls/toggle-switch/semantic-en.md)
+- [ToggleSwitchContentPanel Semantic Structure](./controls/toggle-switch-content-panel/semantic-en.md)
+- [ToolTip Semantic Structure](./controls/tool-tip/semantic-en.md)
+- [Tour Semantic Structure](./controls/tour/semantic-en.md)
+- [TourStep Semantic Structure](./controls/tour-step/semantic-en.md)
+- [TransferListItem Semantic Structure](./controls/transfer-list-item/semantic-en.md)
+- [TransferListView Semantic Structure](./controls/transfer-list-view/semantic-en.md)
+- [TransferRemoveItemButton Semantic Structure](./controls/transfer-remove-item-button/semantic-en.md)
+- [TransferTreeView Semantic Structure](./controls/transfer-tree-view/semantic-en.md)
+- [TransferTreeViewItem Semantic Structure](./controls/transfer-tree-view-item/semantic-en.md)
+- [TreeSelect Semantic Structure](./controls/tree-select/semantic-en.md)
+- [TreeTransfer Semantic Structure](./controls/tree-transfer/semantic-en.md)
+- [TreeView Semantic Structure](./controls/tree-view/semantic-en.md)
+- [TreeViewFlyoutPresenter Semantic Structure](./controls/tree-view-flyout-presenter/semantic-en.md)
+- [TreeViewItem Semantic Structure](./controls/tree-view-item/semantic-en.md)
+- [TreeViewItemDecoration Semantic Structure](./controls/tree-view-item-decoration/semantic-en.md)
+- [Upload Semantic Structure](./controls/upload/semantic-en.md)
+- [UploadDefaultDropArea Semantic Structure](./controls/upload-default-drop-area/semantic-en.md)
+- [UploadDropZone Semantic Structure](./controls/upload-drop-zone/semantic-en.md)
+- [UploadTrigger Semantic Structure](./controls/upload-trigger/semantic-en.md)
+- [VerticalSeparator Semantic Structure](./controls/vertical-separator/semantic-en.md)
+- [Watermark Semantic Structure](./controls/watermark/semantic-en.md)
+- [Window Semantic Structure](./controls/window/semantic-en.md)
+- [WindowMessageManager Semantic Structure](./controls/window-message-manager/semantic-en.md)
+- [WindowNotificationManager Semantic Structure](./controls/window-notification-manager/semantic-en.md)
+- [WindowTitleBar Semantic Structure](./controls/window-title-bar/semantic-en.md)
+- [WindowTitleBarButton Semantic Structure](./controls/window-title-bar-button/semantic-en.md)
+- [WindowTitleBarToggleButton Semantic Structure](./controls/window-title-bar-toggle-button/semantic-en.md)
+- [Semantic aggregate](./llms-semantic-en.md)
